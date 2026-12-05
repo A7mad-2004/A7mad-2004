@@ -1,7 +1,7 @@
 <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C2410C,50:EA580C,100:F5A524&height=180&section=header&text=Ahmad%20Qousa&fontColor=FFF1E3&fontSize=44&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20React%20%2B%20Laravel&descSize=16&descAlignY=58&descAlign=50" width="100%" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EA580C&center=true&vCenter=true&width=600&lines=Programming+isn't+memorizing+syntax;It's+solving+problems+%F0%9F%A7%A9;Building+real+apps+with+React+%2B+Laravel;Open+to+freelance+work+%F0%9F%9A%80" alt="Typing SVG" /> <p> <a href="https://github.com/A7mad-2004"><img src="https://img.shields.io/badge/GitHub-A7mad--2004-2A140A?style=for-the-badge&logo=github&logoColor=FFF1E3" /></a> <img src="https://img.shields.io/badge/Available-Freelance-EA580C?style=for-the-badge&logo=upwork&logoColor=white" /> <img src="https://img.shields.io/badge/Based_in-Gaza,_Palestine-F5A524?style=for-the-badge&logoColor=2A140A" /> </p> </div>
 <img src="https://img.shields.io/badge/-About%20Me-EA580C?style=flat-square" />
 
-I build full-stack web apps: clean React / Next.js front-ends connected to solid Laravel REST APIs. I care about turning real problems into simple, working products — from e-commerce stores to booking systems and admin dashboards.
+I build full-stack web apps of any kind, handling both the back-end and the front-end. I can connect clean React / Next.js front-ends to solid Laravel REST APIs, or build the entire project in Laravel with Blade. I care about turning real problems into simple, working products.
 
 🧩 Programming isn't memorizing syntax — it's solving problems
 🛒 Currently building UrbanFit, my full-stack e-commerce graduation project
