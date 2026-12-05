@@ -19,8 +19,43 @@ Full-stack online clothing store with shop, cart, orders, coupons and a full adm
 🔗 Front-end repo · API repo
 
 </td> </tr> </table>
-<img src="https://img.shields.io/badge/-GitHub%20Stats-EA580C?style=flat-square" />
-<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=A7mad-2004&show_icons=true&hide_border=true&bg_color=FFF1E3&title_color=C2410C&text_color=2A140A&icon_color=EA580C&rank_icon=github" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A7mad-2004&layout=compact&hide_border=true&bg_color=FFF1E3&title_color=C2410C&text_color=2A140A" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=A7mad-2004&hide_border=true&background=FFF1E3&ring=EA580C&fire=F5A524&currStreakLabel=C2410C&currStreakNum=2A140A&sideNums=2A140A&sideLabels=5A4636&dates=5A4636" /> </div>
+<img src="https://img.shields.io/badge/-What%20I%20Build-EA580C?style=flat-square" />
+<table> <tr> <td width="33%" valign="top">
+🛒 E-commerce Stores
+
+Product catalogs, cart & checkout, orders, coupons and admin dashboards.
+
+</td> <td width="33%" valign="top">
+⚙️ REST APIs
+
+Secure Laravel APIs with authentication, clean structure and database transactions.
+
+</td> <td width="33%" valign="top">
+🖥️ Modern Front-ends
+
+Fast, responsive interfaces with React, Next.js, TypeScript and Tailwind.
+
+</td> </tr> <tr> <td width="33%" valign="top">
+📅 Booking Systems
+
+Services, availability and appointment scheduling without double-booking.
+
+</td> <td width="33%" valign="top">
+📊 Admin Dashboards
+
+Manage products, orders and customers with live stats.
+
+</td> <td width="33%" valign="top">
+🔧 Fixes & Features
+
+Debugging, new features and deployment for existing projects.
+
+</td> </tr> </table>
+<img src="https://img.shields.io/badge/-How%20I%20Work-EA580C?style=flat-square" />
+🧠 Understand the problem first, then write the code
+💬 Clear communication and regular progress updates
+🧹 Clean, maintainable code that's easy to hand over
+🚀 Deliver working features, tested and deployed
 <div align="center">
 <img src="https://img.shields.io/badge/-Let's%20Work%20Together-EA580C?style=flat-square" />
 
